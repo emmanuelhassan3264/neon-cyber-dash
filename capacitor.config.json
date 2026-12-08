@@ -1,0 +1,8 @@
+{
+  "appId": "ng.com.elitetechhub.neondash",
+  "appName": "Neon Cyber Dash",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#060813"
+  }
+}
